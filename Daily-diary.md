@@ -17,8 +17,18 @@ future tasks:
 - runn all the exonerate alignments anew with Arabidopsis
 - consider starting a new clean directory based on the tips from Noble?
 
+script to look at:<br>
+(path: /Users/vilde/Documents/conifer_mt/exonerate_annotation/)<br>
+make_gene_sets.py<br>
+parse_exo.py<br>
+run_gene_count.sh<br>
+run_get_count.sh<br>
+run_parsing.sh
+
 usefull UNIX utilities:
-cat - prints the file to screen
+mv - move <br>
+cp - copy <br>
+cat - prints the file to screen<br>
 grep - search function <br>
 sed and awk - are text processors. awk is an entire language built around CSV-files
 `grep -c ">" atha_*.fa` (counts numbers of headers in a file)<br>
