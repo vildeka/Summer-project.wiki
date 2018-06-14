@@ -1,5 +1,5 @@
 ## Arabidopsis thaliana
-Arabidopsis thaliana contains 57 genes, including 3 rRNA genes (10.1038/ng0197-57 ).
+Arabidopsis thaliana contains 57 genes, including 3 rRNA genes (https://doi.org/10.1038/ng0197-57 ).
 There are three files used for the Arabidopsis;
 atha_cds.fa:33 (DNA)
 atha_prots.fa:33 (amino acid)
