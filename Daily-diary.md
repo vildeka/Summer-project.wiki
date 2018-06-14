@@ -3,9 +3,9 @@
 - set up of computer
 
 nyttige shortcuts:
-cmd + C/V/X/A/Z gir standar shortcuts
-alt + ¨ gir tilde ~
-cmd + shift + tab gir rask skifting mellom åpne applikasjoner
+cmd + C/V/X/A/Z gir standar shortcuts<br>
+alt + ¨ gir tilde ~<br>
+cmd + shift + tab gir rask skifting mellom åpne applikasjoner<br>
 fn + backspace gir delete funksjon
 
 # Wednesday 13.06.2018
@@ -18,4 +18,8 @@ future tasks:
 - consider starting a new clean directory based on the tips from Noble?
 
 usefull UNIX utilities:
-grep -c ">" atha_*.fa (counts numbers of headers in a file)
+cat - prints the file to screen
+grep - search function <br>
+sed and awk - are text processors. awk is an entire language built around CSV-files
+`grep -c ">" atha_*.fa` (counts numbers of headers in a file)<br>
+`sed -i 's/cat/dog/' file.txt`(this will replace any occurrence of the characters 'cat' by 'dog')
