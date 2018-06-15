@@ -37,4 +37,43 @@ sed and awk - are text processors. awk is an entire language built around CSV-fi
 # Friday 15.06.2018
 - redoing the exonerate alignments
 
+Notes on exonerate:<br>
+`exonerate --showalignment --model ../query(model) ../contigs`<br>
+`exonerate --showalignment --model protein2genome ../models_mt/atha_cds.fa ../classified_contigs/abie.positive_contigs.all.fa`
 
+models tried: 
+est2genome<br>
+protein2genome<br>
+coding2genome<br>
+
+est2genome<br>
+requires DNA query
+Allow introns to be placed in the alignment, allowing exons on the genomic sequence to align to the query.
+```
+Query: cox2|gi|P93285 Len: 783 Protein: NP_085487.1 cytochrome c oxidase subunit 2
+383 : CTTATGAGTATTCTGACTATAACAGTTCCGATGAGCAGTCACTCACTTTTGACAGTTATA :   442
+         ||||||||||||| |||||||||||||||||||| |||||||  ||||||||||||||||
+17492 : CTTATGAGTATTCAGACTATAACAGTTCCGATGAACAGTCACCAACTTTTGACAGTTATA : 17551
+```
+
+protein2genome<br>
+requires protein query
+NOTE, is the cdna translated back to mRNA or is it the original mRNA data?
+```
+Query: cox2|gi|P93285 Len: 260 Protein: NP_085487.1 cytochrome c oxidase subunit 2
+127 : ArgThrTyrGluTyrSerAspTyrAsnSerSerAspGluGlnSerLeuThrPheAspSer :   146
+         !:! !!|||||||||||||||||||||||||||||||||||||||! !||||||||||||
+         GlnProTyrGluTyrSerAspTyrAsnSerSerAspGluGlnSerProThrPheAspSer
+17488 : CAACCTTATGAGTATTCAGACTATAACAGTTCCGATGAACAGTCACCAACTTTTGACAGT : 17545
+```
+coding2genome<br>
+requires DNA query
+Aligns two DNA sequences by translated of both the query and target in all 6 reading frames, while allowing for gaps and frameshifts. Assumes that the whole sequence is coding.
+```
+Query: cox2|gi|P93285 Len: 783 Protein: NP_085487.1 cytochrome c oxidase subunit 2
+379 : CGGACTTATGAGTATTCTGACTATAACAGTTCCGATGAGCAGTCACTCACTTTTGACAGT :   436
+         ArgThrTyrGluTyrSerAspTyrAsnSerSerAspGluGlnSerLeuThrPheAspSer
+         !:: !!|||||||||||+||||||||||||||||||||+||||||!  ||||||||||||
+         GlnProTyrGluTyrSerAspTyrAsnSerSerAspGluGlnSerProThrPheAspSer
+17488 : CAACCTTATGAGTATTCAGACTATAACAGTTCCGATGAACAGTCACCAACTTTTGACAGT : 17545
+``
