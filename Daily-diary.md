@@ -46,8 +46,8 @@ est2genome<br>
 protein2genome<br>
 coding2genome<br>
 
-est2genome<br>
-requires DNA query
+**est2genome**<br>
+requires DNA query<br>
 Allow introns to be placed in the alignment, allowing exons on the genomic sequence to align to the query.
 ```
 Query: cox2|gi|P93285 Len: 783 Protein: NP_085487.1 cytochrome c oxidase subunit 2
@@ -56,8 +56,8 @@ Query: cox2|gi|P93285 Len: 783 Protein: NP_085487.1 cytochrome c oxidase subunit
 17492 : CTTATGAGTATTCAGACTATAACAGTTCCGATGAACAGTCACCAACTTTTGACAGTTATA : 17551
 ```
 
-protein2genome<br>
-requires protein query
+**protein2genome**<br>
+requires protein query<br>
 NOTE, is the cdna translated back to mRNA or is it the original mRNA data?
 ```
 Query: cox2|gi|P93285 Len: 260 Protein: NP_085487.1 cytochrome c oxidase subunit 2
@@ -66,8 +66,8 @@ Query: cox2|gi|P93285 Len: 260 Protein: NP_085487.1 cytochrome c oxidase subunit
          GlnProTyrGluTyrSerAspTyrAsnSerSerAspGluGlnSerProThrPheAspSer
 17488 : CAACCTTATGAGTATTCAGACTATAACAGTTCCGATGAACAGTCACCAACTTTTGACAGT : 17545
 ```
-coding2genome<br>
-requires DNA query
+**coding2genome**<br>
+requires DNA query<br>
 Aligns two DNA sequences by translated of both the query and target in all 6 reading frames, while allowing for gaps and frameshifts. Assumes that the whole sequence is coding.
 ```
 Query: cox2|gi|P93285 Len: 783 Protein: NP_085487.1 cytochrome c oxidase subunit 2
