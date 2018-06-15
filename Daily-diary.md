@@ -78,4 +78,4 @@ Query: cox2|gi|P93285 Len: 783 Protein: NP_085487.1 cytochrome c oxidase subunit
 17488 : CAACCTTATGAGTATTCAGACTATAACAGTTCCGATGAACAGTCACCAACTTTTGACAGT : 17545
 ```
 
-In the final bash script `run_exonerate.sh`, Lars has chosen to use the protein2genome model for the mRNA genes and est2genome model for the rRNA genes. I'm not sure why he landed on this. 
+In the final bash script `run_exonerate.sh`, Lars has chosen to use the protein2genome model for the mRNA genes and est2genome model for the rRNA genes. I'm not sure why he landed on this. One guess for the mRNA genes would be that protein is more concerned and thus better to use to search for homology.
