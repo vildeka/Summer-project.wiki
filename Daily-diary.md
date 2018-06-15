@@ -17,10 +17,10 @@ future tasks:
 - runn all the exonerate alignments anew with Arabidopsis
 - consider starting a new clean directory based on the tips from Noble?
 
-script to look at:<br>
+scripts to look at:<br>
 (path: /Users/vilde/Documents/conifer_mt/exonerate_annotation/)<br>
-make_gene_sets.py<br>
 parse_exo.py<br>
+make_gene_sets.py<br>
 run_gene_count.sh<br>
 run_get_count.sh<br>
 run_parsing.sh
@@ -36,8 +36,13 @@ sed and awk - are text processors. awk is an entire language built around CSV-fi
 
 # Friday 15.06.2018
 - redoing the exonerate alignments
-- looking at the parse_exo.py script. It uses the two modules argparse and re, which I am unfamiliar with.
+- looking at the `parse_exo.py script`. It uses the two modules argparse and re, which I am unfamiliar with.
 - reading up on argparse and re module (taking some time)
+- trying to comment the `parse_exo.py`, according to PEP 257 
+
+future tasks:
+- finnish the commenting of parse_exo.py`
+- 
 
 Notes on exonerate:<br>
 `exonerate --showalignment --model ../query(model) ../contigs`<br>
