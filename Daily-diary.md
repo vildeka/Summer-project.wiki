@@ -79,3 +79,10 @@ Query: cox2|gi|P93285 Len: 783 Protein: NP_085487.1 cytochrome c oxidase subunit
 ```
 
 In the final bash script `run_exonerate.sh`, Lars has chosen to use the protein2genome model for the mRNA genes and est2genome model for the rRNA genes. I'm not sure why he landed on this. One guess for the mRNA genes would be that protein is more concerned and thus better to use to search for homology. If the mRNA is from the actual data then it should be no need to translate it. 
+
+**score tresholds**
+--percentage<br>
+--bestn<br>
+
+Lars have also used the flags called --percent. with 70 as value. this sets a threshold giving only matches that have a score higher than 70% of the best possible score between query and hit.<br>
+--bestn with value 1 reports only the best hit for each query
