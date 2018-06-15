@@ -36,6 +36,8 @@ sed and awk - are text processors. awk is an entire language built around CSV-fi
 
 # Friday 15.06.2018
 - redoing the exonerate alignments
+- looking at the parse_exo.py script. It uses the two modules argparse and re, which I am unfamiliar with.
+- reading up on argparse and re module (taking some time)
 
 Notes on exonerate:<br>
 `exonerate --showalignment --model ../query(model) ../contigs`<br>
