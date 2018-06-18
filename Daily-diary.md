@@ -88,8 +88,8 @@ Query: cox2|gi|P93285 Len: 783 Protein: NP_085487.1 cytochrome c oxidase subunit
 
 In the final bash script `run_exonerate.sh`, Lars has chosen to use the protein2genome model for the mRNA genes and est2genome model for the rRNA genes. I'm not sure why he landed on this. One guess for the mRNA genes would be that protein is more concerned and thus better to use to search for homology. If the mRNA is from the actual data then it should be no need to translate it. 
 
-**vulgar format**
-`vulgar: name|gi|Q04614 query_start(0) query_end(100) . contig_nr targe_cord(12804) target_cord(12504) - 345 M qyery_len(100) target_len(300)`
+**vulgar format**<br>
+`vulgar: name|gi|Q04614 query_start(0) query_end(100) . contig_nr targe_cord(12804) target_cord(12504) - 345 M qyery_len(100) target_len(300)`<br>
 `vulgar: nad4L|gi|Q04614 0 100 . contig_1735 12804 12504 - 345 M 100 300`
 
 **score tresholds**<br>
