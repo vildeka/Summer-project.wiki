@@ -129,6 +129,7 @@ optional arguments:
 command: `python3 parse_exo.py -e abie_by_atha_prots.exo > abie_atha_prots_hits`<br>
 output format:
 ```
+gene name:              contig_nr                    target coordinates  query coordinates                              
 cox3
    abie_by_atha_prots   contig_5654                         424,  1219     0,265   abie_by_atha_prots_0_265
    abie_by_atha_prots   contig_2065                       19612, 19678     0, 22   abie_by_atha_prots_0_22
