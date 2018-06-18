@@ -94,3 +94,10 @@ In the final bash script `run_exonerate.sh`, Lars has chosen to use the protein2
 
 --percent with 70 as value. This sets a threshold giving only matches that have a score higher than 70% of the best possible score between query and hit.<br>
 --bestn with value 1 reports only the best hit for each query
+
+# Monday 18.06.2018
+- running the `parse_exo.py`script
+
+procedure for running `parse_exo.py`:
+- run `python3 parse_exo.py -e abie_by_atha_prots.exo > abie_atha_prots_hits`
+- run `grep -c '^\S' abie_atha_prots_hits` this checks how many genes has hits. if it returns 33 it means all of the protein genes has hits
