@@ -109,3 +109,27 @@ I don't know what 345 is indicating. I think it lacks the information of the len
 procedure for running `parse_exo.py`:
 - run `python3 parse_exo.py -e abie_by_atha_prots.exo > abie_atha_prots_hits`
 - run `grep -c '^\S' abie_atha_prots_hits` this checks how many genes has hits. if it returns 33 it means all of the protein genes has hits
+
+**Running `parse_exo.py`**
+```
+usage: parse_exo.py [-h] [-c] [-e] [-f F] [-r R]
+                    exoneratefiles [exoneratefiles ...]
+
+positional arguments:
+  exoneratefiles  Output files from Exonerate, containing explicit alignments
+optional arguments:
+  -h, --help      show this help message and exit
+  -c              Just print query coordinates to output
+  -e              Find sequences to edit manually
+  -f F            Name of output file for editable JSON file with gene set
+                  data.
+  -r R            File containing known "accessions" to ignore.
+```
+**-e flag**<br>
+command: `python3 parse_exo.py -e abie_by_atha_prots.exo > abie_atha_prots_hits`<br>
+output format:
+```
+cox3
+   abie_by_atha_prots   contig_5654                         424,  1219     0,265   abie_by_atha_prots_0_265
+   abie_by_atha_prots   contig_2065                       19612, 19678     0, 22   abie_by_atha_prots_0_22
+```
