@@ -125,12 +125,40 @@ optional arguments:
                   data.
   -r R            File containing known "accessions" to ignore.
 ```
+**-c flag**<br>
+command: `python3 parse_exo.py -c abie_by_atha_prots.exo`<br>
+output format:
+```
+query gene name:              query hit coordinates
+abie_by_atha_prots orf25          2   184
+abie_by_atha_prots rps4         221   361
+abie_by_atha_prots rps4          12   228
+```
+
 **-e flag**<br>
 command: `python3 parse_exo.py -e abie_by_atha_prots.exo > abie_atha_prots_hits`<br>
 output format:
 ```
-gene name:              contig_nr                    target coordinates  query coordinates                              
+gene name:              contig_nr               target coordinates  query coordinates                              
 cox3
-   abie_by_atha_prots   contig_5654                         424,  1219     0,265   abie_by_atha_prots_0_265
-   abie_by_atha_prots   contig_2065                       19612, 19678     0, 22   abie_by_atha_prots_0_22
+   abie_by_atha_prots   contig_5654                   424,  1219     0,265   abie_by_atha_prots_0_265
+   abie_by_atha_prots   contig_2065                 19612, 19678     0, 22   abie_by_atha_prots_0_22
+```
+
+**-f flag**<br>
+command: `python3 parse_exo.py abie_by_atha_prots.exo -f abie_atha_JSON`<br>
+output:<br>
+```
+{
+"orfB" : [
+	["abie_by_atha_prots_0_157", 0, 471]
+], 
+"cob" : [
+	["abie_by_atha_prots_0_388", 0, 1164]
+], 
+"ccb382" : [
+	["abie_by_atha_prots_1_149", 0, 453],
+	["abie_by_atha_prots_193_374", 0, 519]
+], 
+}
 ```
