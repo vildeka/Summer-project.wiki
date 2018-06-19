@@ -145,6 +145,10 @@ cox3
    abie_by_atha_prots   contig_2065                 19612, 19678     0, 22   abie_by_atha_prots_0_22
 ```
 **-r flag**<br>
+file with genes to be ignored are to be found in<br>
+path: /Users/vilde/Documents/conifer_mt/exonerate_annotation/gene_sets/to_ignore.txt<br>
+
+
 
 **-f flag**<br>
 command: `python3 parse_exo.py abie_by_atha_prots.exo -f abie_atha_JSON`<br>
