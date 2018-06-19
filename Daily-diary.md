@@ -162,3 +162,7 @@ output:<br>
 ], 
 }
 ```
+# Tuesday 19.06.2018
+- figure out workflow for manual editing
+
+**work
