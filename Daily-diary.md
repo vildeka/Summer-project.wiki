@@ -144,6 +144,7 @@ cox3
    abie_by_atha_prots   contig_5654                   424,  1219     0,265   abie_by_atha_prots_0_265
    abie_by_atha_prots   contig_2065                 19612, 19678     0, 22   abie_by_atha_prots_0_22
 ```
+**-r flag**<br>
 
 **-f flag**<br>
 command: `python3 parse_exo.py abie_by_atha_prots.exo -f abie_atha_JSON`<br>
@@ -165,6 +166,11 @@ output:<br>
 # Tuesday 19.06.2018
 - figure out workflow for manual editing
 
+to do:
+- look for the 3 rRNA genes for Arabidopsis
+- loo for documentation on the number of gene for the other model organisms 
+
 **work flow**
-- run parse_exo.py -e
-- look at each of the 
+- run parse_exo.py -e with all of the species and models at the same time
+- look at one gene at a time for all of the species and models. this makes more sense as it is easier to judge which genes to discard and to keep based on the data from all of the models. 
+- 
