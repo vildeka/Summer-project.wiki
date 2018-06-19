@@ -126,7 +126,7 @@ optional arguments:
   -r R            File containing known "accessions" to ignore.
 ```
 **-c flag**<br>
-command: `python3 parse_exo.py -c abie_by_atha_prots.exo`<br>
+command: `python3 parse_exo.py -c *_prots.exo`<br>
 output format:
 ```
 query gene name:              query hit coordinates
@@ -144,11 +144,11 @@ cox3
    abie_by_atha_prots   contig_5654                   424,  1219     0,265   abie_by_atha_prots_0_265
    abie_by_atha_prots   contig_2065                 19612, 19678     0, 22   abie_by_atha_prots_0_22
 ```
+
 **-r flag**<br>
 file with genes to be ignored are to be found in<br>
 path: /Users/vilde/Documents/conifer_mt/exonerate_annotation/gene_sets/to_ignore.txt<br>
-
-
+It is optional to use when creating the JSON format file. it contains all the name of the genes that are considered to be junk hits. 
 
 **-f flag**<br>
 command: `python3 parse_exo.py abie_by_atha_prots.exo -f abie_atha_JSON`<br>
@@ -176,5 +176,6 @@ to do:
 
 **work flow**
 - run parse_exo.py -e with all of the species and models at the same time
+- there are two directories with gene sets (flag -f) which of these to use?
 - look at one gene at a time for all of the species and models. this makes more sense as it is easier to judge which genes to discard and to keep based on the data from all of the models. 
-- 
+- look at the -e flag files and compare the sequences with the exonerate files to be found in the folder called result_exonerate 
