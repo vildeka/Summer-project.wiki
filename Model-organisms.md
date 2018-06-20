@@ -14,3 +14,4 @@ atha_rna.fa:21 (rRNA)<br>
 ## Gingko biloba
 ## Welwitschia mirabilis
 
+![alt txt](https://img.huffingtonpost.com/asset/578d3ad91300002d0005e8cb.jpeg?cache=wkm8vunwwe&ops=scalefit_970_noupscale) 
