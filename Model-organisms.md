@@ -11,6 +11,16 @@ atha_rna.fa:21 (rRNA)<br>
 
 ## Cycas taitungensis 
 (modell? i alla fall snyggt mt-genom)
+Have 38 protein coding, 3 tRNA and 21 tRNA genes.  
+
+Annotation of Protein-Coding, rRNA, and tRNA Genes
+
+Genome determined  https://doi.org/10.1093/molbev/msn009
+Blast was used with e-values smaller than 0.001 were selected. The exact gene and exon boundaries were determined by alignment of homologous genes from available and annotated plant mtDNAs (table 1). Multiple sequence alignments were performed with MAP2 Web service. Alignments of both nucleotide sequences and the translated amino acid sequences of the protein-coding genes were manually inspected. The tRNA genes were annotated using the tRNAscan-SE program (Lowe and Eddy 1997).
+
+Identification of open reading frames (ORFs) was performed with the Web-based NCBI ORF Finder (http://www.ncbi.nlm.nih.gov/projects/gorf/). 
+
+
 ## Gingko biloba
 ## Welwitschia mirabilis
 
