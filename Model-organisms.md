@@ -29,5 +29,5 @@ Genome assembly by (Chaw et al. 2008): <br>
 The Cycas and Ginkgo mitogenomes are relatively small, have low substitution rates, and possess numerous genes, introns, and edit sites; we infer that these properties were present in the ancestral seed plant. By contrast, the Welwitschia mitogenome has an expanded size coupled with accelerated substitution rates and extensive loss of these functional features. The Picea genome has expanded further, to more than 4 Mb. With regard to structural evolution, the Cycas and Ginkgo mitogenomes share a remarkable amount of intergenic DNA, which may be related to the limited recombinational activity detected at repeats in Ginkgo. Conversely, the Welwitschia mitogenome shares almost no intergenic DNA with any other seed plant. By conducting the first measurements of rates of DNA turnover in seed plant mitogenomes, we discovered that turnover rates vary by orders of magnitude among species.
 ## Welwitschia mirabilis
 <img src="https://github.com/vildeka/vildeka.github.io/blob/master/crossval_score_win7_plt.png?raw=true" width="500" height="400" />
-<img src="https://github.com/vildeka/Summer-project/species.png?raw=true" width="500" height="400" />
+<img src="https://github.com/vildeka/Summer-project/species.png raw=true" width="500" height="400" />
 ![alt txt](https://github.com/vildeka/Summer-project/species.png) 
