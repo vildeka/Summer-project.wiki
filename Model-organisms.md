@@ -10,8 +10,8 @@ atha_rna.fa:21 (rRNA)<br>
 (don't use this file: the file mt_proteins.fa contains 117 proteins)
 
 ## Cycas taitungensis 
-(modell? i alla fall snyggt mt-genom)
-Have 38 protein coding, 3 tRNA and 21 tRNA genes.  
+(modell? i alla fall snyggt mt-genom) <br>
+Have 41 protein coding, 3 tRNA and 21 tRNA genes.  
 
 Annotation of Protein-Coding, rRNA, and tRNA Genes
 
@@ -25,11 +25,18 @@ Chaw S-M, Chun-Chieh Shih A. Wang D. Wu Y-W Liu S-M Chou T-Y. 2008. The mitochon
 ## Gingko biloba
 Have 41 protein coding, 3 tRNA and 27 tRNA genes
 
-Genome assembly by (Chaw et al. 2008): <br>
+Genome assembly by (Wenhu et al. 2016): <br>
 The Cycas and Ginkgo mitogenomes are relatively small, have low substitution rates, and possess numerous genes, introns, and edit sites; we infer that these properties were present in the ancestral seed plant. By contrast, the Welwitschia mitogenome has an expanded size coupled with accelerated substitution rates and extensive loss of these functional features. The Picea genome has expanded further, to more than 4 Mb. With regard to structural evolution, the Cycas and Ginkgo mitogenomes share a remarkable amount of intergenic DNA, which may be related to the limited recombinational activity detected at repeats in Ginkgo. Conversely, the Welwitschia mitogenome shares almost no intergenic DNA with any other seed plant. By conducting the first measurements of rates of DNA turnover in seed plant mitogenomes, we discovered that turnover rates vary by orders of magnitude among species.
-## Welwitschia mirabilis
-<img src="https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/mbe/33/6/10.1093_molbev_msw024/1/msw024f1p.jpeg?Expires=2147483647&Signature=vT6vB5kWadE8lOajDHNRxdLkwgSVUNZkMXMgbotBbpAP0ZVZDmv6eUDob4iPgYBKMVCT3EzmTCubnkiDqcf7QWLXytxR4oOuUYXR7RpjOsNs1StdUPpfFMxcLInX6EnNxaITfxOWsk6yPVSVt3KEizBNQ~CsWqvefzlTeqHd5B9kvXa7e3BgCL5KJG9jz4aPpxJpqcisc6FQuB~h43aGTkYWXWccMRLEj8Bz8ZsGrlTvEXt7Zpumnl2JrqSZ43eC6vVqCnnQOtC0t65eGLX0VCb57GEo66AgZFUWjEfvM3aXPO0LIbONpDDCRfR-c0ZT2Cp1aaUvAYNGJEqcURnXgQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA?raw=true" width="500" height="400" />
 
+![alt txt](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/mbe/33/6/10.1093_molbev_msw024/1/m_msw024f1p.jpeg?Expires=2147483647&Signature=l4qGtAyIBoDzbg9-1DG9CHWbeYkGQoXr9G0dH~IeVAA8AXZ97OcRvik0x5s1bq7V9bn9ljHZVp2XLGZuyZxnO~m9fKUYz~lPJaeKvhlk6c3GrdUDzGhWTQ1pDnNp3Nm8V5BywrW~Hf57XQDButwpAI2WH5bu~r0KLmARdI-1ydoo8L5y8i2h1irtc5KtAraYVqQ2YiWoKdHAZw6RHURHUJtjQSgWhDd4fTOQNNx70B~5XeMaETRaX6zYmxshWGvNSEq1qHr2fNVWZBMyvXJwxj2MwdWg4cC6WfdZt28WDncwNlwmBcEyR6sx4TbG6tC8UySJu3dZ5POghSQPSrlSYA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA)
+
+Wenhu Guo, Felix Grewe, Weishu Fan, Gregory J. Young, Volker Knoop, Jeffrey D. Palmer, Jeffrey P. Mower; Ginkgo and Welwitschia Mitogenomes Reveal Extreme Contrasts in Gymnosperm Mitochondrial Evolution, Molecular Biology and Evolution, Volume 33, Issue 6, 1 June 2016, Pages 1448–1460, Available form don: https://doi.org/10.1093/molbev/msw024
+
+## Welwitschia mirabilis
+Have 29 protein coding, 3 tRNA and 8 tRNA genes
+
+Genome assembly by (Wenhu et al. 2016): <br>
 
 <img src="https://github.com/vildeka/Summer-project/blob/master/species.png?raw=true" />
-![alt txt](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/mbe/33/6/10.1093_molbev_msw024/1/msw024f1p.jpeg?Expires=2147483647&Signature=vT6vB5kWadE8lOajDHNRxdLkwgSVUNZkMXMgbotBbpAP0ZVZDmv6eUDob4iPgYBKMVCT3EzmTCubnkiDqcf7QWLXytxR4oOuUYXR7RpjOsNs1StdUPpfFMxcLInX6EnNxaITfxOWsk6yPVSVt3KEizBNQ~CsWqvefzlTeqHd5B9kvXa7e3BgCL5KJG9jz4aPpxJpqcisc6FQuB~h43aGTkYWXWccMRLEj8Bz8ZsGrlTvEXt7Zpumnl2JrqSZ43eC6vVqCnnQOtC0t65eGLX0VCb57GEo66AgZFUWjEfvM3aXPO0LIbONpDDCRfR-c0ZT2Cp1aaUvAYNGJEqcURnXgQ__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA) 
+
+
