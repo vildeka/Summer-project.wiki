@@ -6,9 +6,10 @@ nyttige shortcuts:
 cmd + C/V/X/A/Z gir standar shortcuts<br>
 alt + ¨ gir tilde ~<br>
 cmd + shift + tab gir rask skifting mellom åpne applikasjoner<br>
-fn + backspace gir delete funksjon
-shift + alt + 7 gives backward slash (\)
-cmd + N gives new file in atom
+fn + backspace gir delete funksjon<br>
+shift + alt + 7 gives backward slash (\)<br>
+cmd + N gives new file in atom but not saved <br>
+ctrl + 0 gives helps choose folder then press a and give name of new file<br>
 
 # Thursday 14.06.2018
 - getting familiar with the directory and the files
@@ -222,3 +223,4 @@ Wenhu Guo, Felix Grewe, Weishu Fan, Gregory J. Young, Volker Knoop, Jeffrey D. P
 
 # Thursday 21.06.2018
 - 
+python3 ~/Documents/conifer_mt/exonerate_annotation/parse_exo.py -e abie_by_atha_prots.exo gnet_by_atha_prots.exo~ juni_by_atha_prots.exo  pice_by_atha_prots.exo pine_by_atha_prots.exo taxu_by_atha_prots.exo abie_by_ctai_prots.exo gnet_by_ctai_prots.exo~ juni_by_ctai_prots.exo  pice_by_ctai_prots.exo pine_by_ctai_prots.exo taxu_by_ctai_prots.exo abie_by_gbil_prots.exo gnet_by_gbil_prots.exo~ juni_by_gbil_prots.exo  pice_by_gbil_prots.exo pine_by_gbil_prots.exo taxu_by_gbil_prots.exo abie_by_wmir_prots.exo gnet_by_wmir_prots.exo~ juni_by_wmir_prots.exo  pice_by_wmir_prots.exo pine_by_wmir_prots.exo taxu_by_wmir_prots.exo ~/Documents/conifer_mt/exonerate_annotation/all_prots_hits
