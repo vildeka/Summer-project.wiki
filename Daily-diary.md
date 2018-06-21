@@ -179,3 +179,8 @@ to do:
 - there are two directories with gene sets (flag -f) which of these to use?
 - look at one gene at a time for all of the species and models. this makes more sense as it is easier to judge which genes to discard and to keep based on the data from all of the models. 
 - look at the -e flag files and compare the sequences with the exonerate files to be found in the folder called result_exonerate 
+
+# Wednesday 21.06.2018
+- went through the model organisms to find the number of genes, see wiki page model organisms 
+-looking for missing ran genes for Arabidopsis
+
