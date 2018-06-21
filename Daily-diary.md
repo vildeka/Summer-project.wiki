@@ -182,5 +182,35 @@ to do:
 
 # Wednesday 21.06.2018
 - went through the model organisms to find the number of genes, see wiki page model organisms 
--looking for missing ran genes for Arabidopsis
+-looking for missing rRNA genes for Arabidopsis
 
+```
+130-229-15-243-dhcp:models_mt vilde$ grep -c ">" gbil_*.fa
+gbil_cds.fa:40
+gbil_prots.fa:40
+gbil_rna.fa:23
+130-229-15-243-dhcp:models_mt vilde$ grep -c ">" wmir_*.fa
+wmir_cds.fa:29
+wmir_prots.fa:29
+wmir_rna.fa:8
+130-229-15-243-dhcp:models_mt vilde$ grep -c ">" ctai_*.fa
+ctai_cds.fa:39
+ctai_prots.fa:39
+ctai_rna.fa:26
+130-229-15-243-dhcp:models_mt vilde$
+
+```
+Table 1.
+General Features of Gymnosperm Mitogenomes.
+ 	               Cycas 	        Ginkgo 	        Welwitschia 
+Accession 	       AP009381 	KM672373 	KT313400 
+Size (bp) 	        414,903 	346,544 	978,846 
+GC% 	                46.9 	        50.4 	        53.0 
+Genes 	                71 	        67 	        40 
+  tRNAs 	        27 	        23 	        8 
+  rRNAs 	        3 	        3 	        3 
+  Protein coding 	41 	        41 	        29 
+Introns 	        26 	        25 	        10 
+Predicted edit sites 	1,214 	        1,306 	        226 
+
+source 
