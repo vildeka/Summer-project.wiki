@@ -180,7 +180,7 @@ to do:
 - look at one gene at a time for all of the species and models. this makes more sense as it is easier to judge which genes to discard and to keep based on the data from all of the models. 
 - look at the -e flag files and compare the sequences with the exonerate files to be found in the folder called result_exonerate 
 
-# Wednesday 21.06.2018
+# Wednesday 20.06.2018
 - went through the model organisms to find the number of genes, see wiki page called Model organisms 
 - looking for missing rRNA genes for Arabidopsis
 
@@ -215,3 +215,6 @@ Predicted edit sites 	1,214 	        1,306 	        226
 ```
 source:
 Wenhu Guo, Felix Grewe, Weishu Fan, Gregory J. Young, Volker Knoop, Jeffrey D. Palmer, Jeffrey P. Mower; Ginkgo and Welwitschia Mitogenomes Reveal Extreme Contrasts in Gymnosperm Mitochondrial Evolution, Molecular Biology and Evolution, Volume 33, Issue 6, 1 June 2016, Pages 1448–1460, Available form don: https://doi.org/10.1093/molbev/msw024
+
+# Thursday 21.06.2018
+- 
