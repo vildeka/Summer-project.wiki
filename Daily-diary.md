@@ -182,7 +182,10 @@ to do:
 
 # Wednesday 20.06.2018
 - went through the model organisms to find the number of genes, see wiki page called Model organisms 
-- looking for missing rRNA genes for Arabidopsis
+- checking for missing genes in the files for the model organisms 
+
+to do:
+- identify missing genes and include them in the files
 
 ```
 130-229-15-243-dhcp:models_mt vilde$ grep -c ">" gbil_*.fa
