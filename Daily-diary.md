@@ -200,9 +200,11 @@ ctai_rna.fa:26
 130-229-15-243-dhcp:models_mt vilde$
 
 ```
+This shows that the files for the Ginkgo is missing one protein coding gene and Cycas is missing two protein coding genes and one tRNA gene. This is in addition to the lack of rRNA genes. 
+```
 Table 1.
 General Features of Gymnosperm Mitogenomes.
- 	               Cycas 	        Ginkgo 	        Welwitschia 
+ 	               Cycas 	        Ginkgo 	        Welwitschia<br> 
 Accession 	       AP009381 	KM672373 	KT313400 
 Size (bp) 	        414,903 	346,544 	978,846 
 GC% 	                46.9 	        50.4 	        53.0 
@@ -211,6 +213,7 @@ Genes 	                71 	        67 	        40
   rRNAs 	        3 	        3 	        3 
   Protein coding 	41 	        41 	        29 
 Introns 	        26 	        25 	        10 
-Predicted edit sites 	1,214 	        1,306 	        226 
-
-source 
+Predicted edit sites 	1,214 	        1,306 	        226
+```
+source:
+Wenhu Guo, Felix Grewe, Weishu Fan, Gregory J. Young, Volker Knoop, Jeffrey D. Palmer, Jeffrey P. Mower; Ginkgo and Welwitschia Mitogenomes Reveal Extreme Contrasts in Gymnosperm Mitochondrial Evolution, Molecular Biology and Evolution, Volume 33, Issue 6, 1 June 2016, Pages 1448–1460, Available form don: https://doi.org/10.1093/molbev/msw024
