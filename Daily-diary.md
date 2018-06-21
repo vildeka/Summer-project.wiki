@@ -200,7 +200,7 @@ ctai_rna.fa:26
 130-229-15-243-dhcp:models_mt vilde$
 
 ```
-This shows that the files for the Ginkgo is missing one protein coding gene and Cycas is missing two protein coding genes and one tRNA gene. This is in addition to the lack of rRNA genes. 
+This shows that the files for the Ginkgo is missing one protein coding gene and Cycas is missing two protein coding genes and one tRNA gene. This is in addition to the lack of rRNA genes for all of the model organisms.
 ```
 Table 1.
 General Features of Gymnosperm Mitogenomes.
