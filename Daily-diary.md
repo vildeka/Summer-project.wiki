@@ -181,8 +181,8 @@ to do:
 - look at the -e flag files and compare the sequences with the exonerate files to be found in the folder called result_exonerate 
 
 # Wednesday 21.06.2018
-- went through the model organisms to find the number of genes, see wiki page model organisms 
--looking for missing rRNA genes for Arabidopsis
+- went through the model organisms to find the number of genes, see wiki page called Model organisms 
+- looking for missing rRNA genes for Arabidopsis
 
 ```
 130-229-15-243-dhcp:models_mt vilde$ grep -c ">" gbil_*.fa
@@ -202,7 +202,7 @@ This shows that the files for the Ginkgo is missing one protein coding gene and 
 ```
 Table 1.
 General Features of Gymnosperm Mitogenomes.
- 	               Cycas 	        Ginkgo 	        Welwitschia<br> 
+ 	               Cycas 	        Ginkgo 	        Welwitschia
 Accession 	       AP009381 	KM672373 	KT313400 
 Size (bp) 	        414,903 	346,544 	978,846 
 GC% 	                46.9 	        50.4 	        53.0 
