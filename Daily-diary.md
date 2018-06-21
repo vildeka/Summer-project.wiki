@@ -8,6 +8,7 @@ alt + ¨ gir tilde ~<br>
 cmd + shift + tab gir rask skifting mellom åpne applikasjoner<br>
 fn + backspace gir delete funksjon
 shift + alt + 7 gives backward slash (\)
+cmd + N gives new file in atom
 
 # Thursday 14.06.2018
 - getting familiar with the directory and the files
