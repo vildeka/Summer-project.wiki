@@ -10,6 +10,7 @@ fn + backspace gir delete funksjon<br>
 shift + alt + 7 gives backward slash (\)<br>
 cmd + N gives new file in atom but not saved <br>
 ctrl + 0 gives helps choose folder then press a and give name of new file<br>
+cmd + shift + 7 comments out full blocks of code<br>
 
 # Thursday 14.06.2018
 - getting familiar with the directory and the files
