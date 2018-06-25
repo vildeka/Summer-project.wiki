@@ -233,3 +233,21 @@ Wenhu Guo, Felix Grewe, Weishu Fan, Gregory J. Young, Volker Knoop, Jeffrey D. P
 # Thursday 21.06.2018
 - 
 python3 ~/Documents/conifer_mt/exonerate_annotation/parse_exo.py -e abie_by_atha_prots.exo gnet_by_atha_prots.exo juni_by_atha_prots.exo  pice_by_atha_prots.exo pine_by_atha_prots.exo taxu_by_atha_prots.exo abie_by_ctai_prots.exo gnet_by_ctai_prots.exo juni_by_ctai_prots.exo  pice_by_ctai_prots.exo pine_by_ctai_prots.exo taxu_by_ctai_prots.exo abie_by_gbil_prots.exo gnet_by_gbil_prots.exo juni_by_gbil_prots.exo  pice_by_gbil_prots.exo pine_by_gbil_prots.exo taxu_by_gbil_prots.exo abie_by_wmir_prots.exo gnet_by_wmir_prots.exo juni_by_wmir_prots.exo  pice_by_wmir_prots.exo pine_by_wmir_prots.exo taxu_by_wmir_prots.exo ~/Documents/conifer_mt/exonerate_annotation/all_prots_hits
+
+# Monday 25.06.2018
+- workflow
+
+**workflow**
+1. I re-run the parse_exo.py -e with each species separately against all the model organism:<br>
+command:<br>
+```
+python3 parse_exo.py -e ../results_exonerate/pine_by_atha_prots.exo ../results_exonerate/pine_by_ctai_prots.exo ../results_exonerate/pine_by_gbil_prots.exo ../results_exonerate/pine_by_wmir_prots.exo  > 0_pine_by_models_prots
+```
+
+path: /Users/vilde/Documents/conifer_mt/gene_sets_-e/
+´0_abie_by_models_prots
+0_gnet_by_models_prots
+0_juni_by_models_prots
+0_pine_by_models_prots
+0_taxu_by_models_prots´<br>
+The ´0_´is just to keep them as the first files listed in the folder.
