@@ -243,6 +243,7 @@ command:<br>
 ```
 python3 parse_exo.py -e ../results_exonerate/pine_by_atha_prots.exo ../results_exonerate/pine_by_ctai_prots.exo ../results_exonerate/pine_by_gbil_prots.exo ../results_exonerate/pine_by_wmir_prots.exo  > 0_pine_by_models_prots
 ```
+I created the small script called `command.py`to replace the species name. I might want to make this into a bash that can execute all of the files at the same time.<br>
 
 path: /Users/vilde/Documents/conifer_mt/gene_sets_-e/
 ´0_abie_by_models_prots
@@ -251,3 +252,9 @@ path: /Users/vilde/Documents/conifer_mt/gene_sets_-e/
 0_pine_by_models_prots
 0_taxu_by_models_prots´<br>
 The ´0_´is just to keep them as the first files listed in the folder.
+
+2. I concatenated the file to a big file called `all_species_by_models_prots`<br>
+command: `cat 0_abie_by_models_prots 0_gnet_by_models_prots 0_juni_by_models_prots 0_pine_by_models_prots 0_taxu_by_models_prots > all_species_by_models_prots`
+
+3. After waisting one and a half day on this, I asked stack overflow and got a code to sort the file by gene names:
+command: `awk 'BEGIN{RS="";FS="\n";OFS="|"}{gsub(FS,OFS);print}' all_species_by_models_prots | sort    | awk 'BEGIN{ORS="\n\n";OFS="\n";FS="\\|"}{gsub(FS,OFS);print}' > outputfile10`
