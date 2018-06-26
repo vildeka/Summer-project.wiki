@@ -256,9 +256,11 @@ The ´0_´is just to keep them as the first files listed in the folder.
 2. I concatenated the file to a big file called `all_species_by_models_prots`<br>
 command: `cat 0_abie_by_models_prots 0_gnet_by_models_prots 0_juni_by_models_prots 0_pine_by_models_prots 0_taxu_by_models_prots > all_species_by_models_prots`
 
-3. After waisting one and a half day on this, I asked stack overflow and got a code to sort the file by gene names:
+3. After waisting one and a half day on this, I asked stack overflow and got a code to sort the file by gene names:<br>
 command: 
 ```
 awk 'BEGIN{RS="";FS="\n";OFS="|"}{gsub(FS,OFS)}1' all_species_by_models_prots | sort \
    | awk 'BEGIN{ORS="\n\n";OFS="\n";FS="\\|"}{gsub(FS,OFS)}1' > outputfile
 ```
+3. Then I transferred the file into excel for better visualisation.<br>
+path: `/Users/vilde/Documents/run_exonerate -e` 
