@@ -5,6 +5,7 @@
 nyttige shortcuts:
 cmd + C/V/X/A/Z gir standar shortcuts<br>
 alt + ¨ gir tilde ~<br>
+Alt + Shift 8/9 gir {/}
 cmd + shift + tab gir rask skifting mellom åpne applikasjoner<br>
 fn + backspace gir delete funksjon<br>
 shift + alt + 7 gives backward slash (\)<br>
@@ -147,7 +148,7 @@ cox3
    abie_by_atha_prots   contig_5654                   424,  1219     0,265   abie_by_atha_prots_0_265
    abie_by_atha_prots   contig_2065                 19612, 19678     0, 22   abie_by_atha_prots_0_22
 ```
-It also creates separate files for each gene containing the contig sequence that matched with query for that gene: 
+It also creates separate files for each gene containing the contig sequence that matched with query for that gene. the file is named by the gene e.g `cox3`: 
 
 ```
 >abie_by_atha_prots_0_265 contig_5654 (424, 1219) cox3
