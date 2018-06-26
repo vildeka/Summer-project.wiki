@@ -257,4 +257,6 @@ The ´0_´is just to keep them as the first files listed in the folder.
 command: `cat 0_abie_by_models_prots 0_gnet_by_models_prots 0_juni_by_models_prots 0_pine_by_models_prots 0_taxu_by_models_prots > all_species_by_models_prots`
 
 3. After waisting one and a half day on this, I asked stack overflow and got a code to sort the file by gene names:
-command: `awk 'BEGIN{RS="";FS="\n";OFS="|"}{gsub(FS,OFS);print}' all_species_by_models_prots | sort    | awk 'BEGIN{ORS="\n\n";OFS="\n";FS="\\|"}{gsub(FS,OFS);print}' > outputfile10`
+command: ```
+awk 'BEGIN{RS="";FS="\n";OFS="|"}{gsub(FS,OFS);print}' all_species_by_models_prots | sort    | awk 'BEGIN{ORS="\n\n";OFS="\n";FS="\\|"}{gsub(FS,OFS);print}' > outputfile10
+```
