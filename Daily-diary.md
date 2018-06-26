@@ -251,6 +251,7 @@ path: /Users/vilde/Documents/conifer_mt/gene_sets_-e/
 0_abie_by_models_prots
 0_gnet_by_models_prots
 0_juni_by_models_prots
+0_pice_by_models_prots
 0_pine_by_models_prots
 0_taxu_by_models_prots
 ```
@@ -259,7 +260,7 @@ The `0_`is just to keep them as the first files listed in the folder.
 2. I concatenated the file to a big file called `all_species_by_models_prots`<br>
 command:<br> 
 ```
-cat 0_abie_by_models_prots 0_gnet_by_models_prots 0_juni_by_models_prots 0_pine_by_models_prots 0_taxu_by_models_prots > all_species_by_models_prots
+cat 0_abie_by_models_prots 0_gnet_by_models_prots 0_juni_by_models_prots 0_pice_by_models_prots 0_pine_by_models_prots 0_taxu_by_models_prots > all_species_by_models_prots
 ```
 
 3. After waisting one and a half day on this, I asked stack overflow and got a code to sort the file by gene names:<br>
