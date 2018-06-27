@@ -275,3 +275,20 @@ path: `/Users/vilde/Documents/run_exonerate -e.xlsx`
 # Thursday 26.06.2018
 
 # Wednesday 27.06.2018
+genes to ignore:
+ND2
+ND5
+
+anomalies in exonerate results (what to look for):
+examples:<br>
+```
+Ile<-><-><->AsnSerArgAlaThrSerGluSerGluThrMetTyrCysValTyrValAl :  208
+!             !!:!!:!!.!.!!..!...:!!:!!..!:!!|||||||||||||||||
+ThrPheIleSerAlaAsnLysGlyAlaAspSerAlaLysValLeuTyrCysValTyrValAl
+ACGTTTATTAGCGCCAACAAGGGGGCGGATAGTGCCAAAGTACTGTATTGCGTATATGTCGC : 2518
+
+Leu<-><->Lys
+:!!      |||
+IleLeuAspLys
+ATTCTGGACAAAG
+``
