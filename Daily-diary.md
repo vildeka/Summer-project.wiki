@@ -270,6 +270,8 @@ awk 'BEGIN{RS="";FS="\n";OFS="|"}{gsub(FS,OFS)}1' all_species_by_models_prots | 
    | awk 'BEGIN{ORS="\n\n";OFS="\n";FS="\\|"}{gsub(FS,OFS)}1' > outputfile
 ```
 4. Then I transferred the file into excel for better visualisation.<br>
-path: `/Users/vilde/Documents/run_exonerate -e` 
+path: `/Users/vilde/Documents/run_exonerate -e.xlsx` 
 
 # Thursday 26.06.2018
+
+# Wednesday 27.06.2018
