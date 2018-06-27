@@ -287,6 +287,13 @@ Ile<-><-><->AsnSerArgAlaThrSerGluSerGluThrMetTyrCysValTyrValAl :  208
 ThrPheIleSerAlaAsnLysGlyAlaAspSerAlaLysValLeuTyrCysValTyrValAl
 ACGTTTATTAGCGCCAACAAGGGGGCGGATAGTGCCAAAGTACTGTATTGCGTATATGTCGC : 2518
 
+
+LeuGlnAsnLeuAlaArgHisThrAlaGluGluAlaSerSerSerSerAlaLeuTyrCysVa :  217
+! !  !  !:!!::!  !:!!      :!!! !|||..!|||:!!!.!!.!|||||||||||
+ArgThrPheIleSerAlaAsn------LysGlyAlaAspSerAlaLysValLeuTyrCysVa
+CGTACGTTTATTAGCGCCAAC------AAGGGGGCGGATAGTGCCAAAGTACTGTATTGCGT : 2527
+
+
 Leu<-><->Lys
 :!!      |||
 IleLeuAspLys
