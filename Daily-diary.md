@@ -217,9 +217,9 @@ This shows that the files for the Ginkgo is missing one protein coding gene and 
 Cycas missing: nad2, nad5, trnP-AGG (previously not annotated)
 Ginkgo missing: rpl10 (only exist in partial)
 
-Because rpl10 only is partial, we decided to leave it out. 
-The trnP-AGG was also left out as it was not to be found at the NCBI page for the Cycas mt-genome. 
-For Cycas, it turned out that Lars had been using an older genome from 2008. I found the two missing genes in a article form from 2016. 
+- Because rpl10 only is partial, we decided to leave it out. 
+- The trnP-AGG was also left out as it was not to be found at the NCBI page for the Cycas mt-genome. 
+- For Cycas, it turned out that Lars had been using an older genome from 2008. I found the two missing genes in a article form from 2016. 
 Old: https://www.ncbi.nlm.nih.gov/nuccore/166895601<br>
 new: https://www.ncbi.nlm.nih.gov/nuccore/AP009381.1
 ```
@@ -240,8 +240,8 @@ source:
 Wenhu Guo, Felix Grewe, Weishu Fan, Gregory J. Young, Volker Knoop, Jeffrey D. Palmer, Jeffrey P. Mower; Ginkgo and Welwitschia Mitogenomes Reveal Extreme Contrasts in Gymnosperm Mitochondrial Evolution, Molecular Biology and Evolution, Volume 33, Issue 6, 1 June 2016, Pages 1448–1460, Available form don: https://doi.org/10.1093/molbev/msw024
 
 # Thursday 21.06.2018
-- 
-python3 ~/Documents/conifer_mt/exonerate_annotation/parse_exo.py -e abie_by_atha_prots.exo gnet_by_atha_prots.exo juni_by_atha_prots.exo  pice_by_atha_prots.exo pine_by_atha_prots.exo taxu_by_atha_prots.exo abie_by_ctai_prots.exo gnet_by_ctai_prots.exo juni_by_ctai_prots.exo  pice_by_ctai_prots.exo pine_by_ctai_prots.exo taxu_by_ctai_prots.exo abie_by_gbil_prots.exo gnet_by_gbil_prots.exo juni_by_gbil_prots.exo  pice_by_gbil_prots.exo pine_by_gbil_prots.exo taxu_by_gbil_prots.exo abie_by_wmir_prots.exo gnet_by_wmir_prots.exo juni_by_wmir_prots.exo  pice_by_wmir_prots.exo pine_by_wmir_prots.exo taxu_by_wmir_prots.exo ~/Documents/conifer_mt/exonerate_annotation/all_prots_hits
+- I spent the whole day trying to sort the output from run_exonerate -e
+- I posted my first ever question on stack overflow :)
 
 # Monday 25.06.2018
 - workflow
@@ -249,40 +249,55 @@ python3 ~/Documents/conifer_mt/exonerate_annotation/parse_exo.py -e abie_by_atha
 **workflow**
 1. I re-run the parse_exo.py -e with each species separately against all the model organism:<br>
 command:<br>
-```
-python3 parse_exo.py -e ../results_exonerate/pine_by_atha_prots.exo ../results_exonerate/pine_by_ctai_prots.exo ../results_exonerate/pine_by_gbil_prots.exo ../results_exonerate/pine_by_wmir_prots.exo  > 0_pine_by_models_prots
-```
-I created the small script called `command.py`to replace the species name. I might want to make this into a bash that can execute all of the files at the same time.<br>
+   ```
+   python3 parse_exo.py -e ../results_exonerate/pine_by_atha_prots.exo ../results_exonerate/pine_by_ctai_prots.exo ../results_exonerate/pine_by_gbil_prots.exo ../results_exonerate/pine_by_wmir_prots.exo  > 0_pine_by_models_prots
+   ```
+   I created the small script called `command.py`to replace the species name. I might want to make this into a bash that can execute all of the files at the same time.<br>
 
-path: /Users/vilde/Documents/conifer_mt/gene_sets_-e/
-```
-0_abie_by_models_prots
-0_gnet_by_models_prots
-0_juni_by_models_prots
-0_pice_by_models_prots
-0_pine_by_models_prots
-0_taxu_by_models_prots
-```
-The `0_`is just to keep them as the first files listed in the folder.
+   path: /Users/vilde/Documents/conifer_mt/gene_sets_-e/
+   ```
+   0_abie_by_models_prots
+   0_gnet_by_models_prots
+   0_juni_by_models_prots
+   0_pice_by_models_prots
+   0_pine_by_models_prots
+   0_taxu_by_models_prots
+   0_pgla_by_models_prots
+   0_ptae_by_models_prots
+   ```
+   The `0_`is just to keep them as the first files listed in the folder.
 
 2. I concatenated the file to a big file called `all_species_by_models_prots`<br>
 command:<br> 
-```
-cat 0_abie_by_models_prots 0_gnet_by_models_prots 0_juni_by_models_prots 0_pice_by_models_prots 0_pine_by_models_prots 0_taxu_by_models_prots > all_species_by_models_prots
-```
+   ```
+   cat 0_abie_by_models_prots 0_gnet_by_models_prots 0_juni_by_models_prots 0_pice_by_models_prots 0_pine_by_models_prots 0_taxu_by_models_prots 0_pgla_by_models_prots 0_ptae_by_models_prots > all_species_by_models_prots
+   ```
 
-3. After waisting one and a half day on this, I asked stack overflow and got a code to sort the file by gene names:<br>
-command: 
-```
-awk 'BEGIN{RS="";FS="\n";OFS="|"}{gsub(FS,OFS)}1' all_species_by_models_prots | sort \
-   | awk 'BEGIN{ORS="\n\n";OFS="\n";FS="\\|"}{gsub(FS,OFS)}1' > outputfile
-```
-4. Then I transferred the file into excel for better visualisation.<br>
+3. I run the the -e flag with all species and all models at the same time, to get the gene files to contain hits from all species
+   command: 
+   ```
+   python3 parse_exo.py -e ../results_exonerate/abie_by_atha_prots.exo ../results_exonerate/gnet_by_atha_prots.exo ../results_exonerate/juni_by_atha_prots.exo ../results_exonerate/pice_by_atha_prots.exo ../results_exonerate/pine_by_atha_prots.exo ../results_exonerate/taxu_by_atha_prots.exo ../results_exonerate/abie_by_ctai_prots.exo ../results_exonerate/gnet_by_ctai_prots.exo ../results_exonerate/juni_by_ctai_prots.exo ../results_exonerate/pice_by_ctai_prots.exo ../results_exonerate/pine_by_ctai_prots.exo ../results_exonerate/taxu_by_ctai_prots.exo ../results_exonerate/abie_by_gbil_prots.exo ../results_exonerate/gnet_by_gbil_prots.exo ../results_exonerate/juni_by_gbil_prots.exo ../results_exonerate/pice_by_gbil_prots.exo ../results_exonerate/pine_by_gbil_prots.exo ../results_exonerate/taxu_by_gbil_prots.exo ../results_exonerate/abie_by_wmir_prots.exo ../results_exonerate/gnet_by_wmir_prots.exo ../results_exonerate/juni_by_wmir_prots.exo ../results_exonerate/pice_by_wmir_prots.exo ../results_exonerate/pine_by_wmir_prots.exo ../results_exonerate/taxu_by_wmir_prots.exo ../results_exonerate/pgla_by_atha_prots.exo ../results_exonerate/pgla_by_ctai_prots.exo ../results_exonerate/pgla_by_gbil_prots.exo ../results_exonerate/pgla_by_wmir_prots.exo ../results_exonerate/ptae_by_atha_prots.exo ../results_exonerate/ptae_by_ctai_prots.exo ../results_exonerate/ptae_by_gbil_prots.exo ../results_exonerate/ptae_by_wmir_prots.exo > 0_all_prots_hits
+   ```
+
+4. After waisting one and a half day on this, I asked stack overflow and got a code to sort the file by gene names:<br>
+   command: 
+   ```
+   awk 'BEGIN{RS="";FS="\n";OFS="|"}{gsub(FS,OFS)}1' all_species_by_models_prots | sort \
+      | awk 'BEGIN{ORS="\n\n";OFS="\n";FS="\\|"}{gsub(FS,OFS)}1' > sorted_all_species_by_models_prots
+   ```
+5. Then I transferred the file into excel for better visualisation.<br>
 path: `/Users/vilde/Documents/run_exonerate -e.xlsx` 
 
 # Thursday 26.06.2018
+- I looked at the missing genes and included them. See earlier post Wednesday 20.06.2018
+
+to do:
+- still have to get the rRNA genes
 
 # Wednesday 27.06.2018
+- I had to run all the exonerate files again to include the two new genes for Cycas
+- started annotating the genes
+
 genes to ignore:
 ND2
 ND5
@@ -290,12 +305,13 @@ ND5
 anomalies in exonerate results (what to look for):
 examples:<br>
 ```
+Indel in query:
 Ile<-><-><->AsnSerArgAlaThrSerGluSerGluThrMetTyrCysValTyrValAl :  208
 !             !!:!!:!!.!.!!..!...:!!:!!..!:!!|||||||||||||||||
 ThrPheIleSerAlaAsnLysGlyAlaAspSerAlaLysValLeuTyrCysValTyrValAl
 ACGTTTATTAGCGCCAACAAGGGGGCGGATAGTGCCAAAGTACTGTATTGCGTATATGTCGC : 2518
 
-
+Indel in target:
 LeuGlnAsnLeuAlaArgHisThrAlaGluGluAlaSerSerSerSerAlaLeuTyrCysVa :  217
 ! !  !  !:!!::!  !:!!      :!!! !|||..!|||:!!!.!!.!|||||||||||
 ArgThrPheIleSerAlaAsn------LysGlyAlaAspSerAlaLysValLeuTyrCysVa
@@ -307,5 +323,5 @@ Leu<-><->Lys
 IleLeuAspLys
 ATTCTGGACAAAG
 ``
-
+# Friday 29.06.2018
 there are 56 genes total between the four model organisms. 
