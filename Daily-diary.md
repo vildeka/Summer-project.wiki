@@ -214,10 +214,11 @@ ctai_prots.fa:39
 ctai_rna.fa:26
 ```
 This shows that the files for the Ginkgo is missing one protein coding gene and Cycas is missing two protein coding genes and one tRNA gene. This is in addition to the lack of rRNA genes for all of the model organisms.
-Cycas missing: nad2, nad5
+Cycas missing: nad2, nad5, trnP-AGG (previously not annotated)
 Ginkgo missing: rpl10 (only exist in partial)
 
 Because rpl10 only is partial, we decided to leave it out. 
+The trnP-AGG was also left out as it was not to be found at the NCBI page for the Cycas mt-genome. 
 For Cycas, it turned out that Lars had been using an older genome from 2008. I found the two missing genes in a article form from 2016. 
 Old: https://www.ncbi.nlm.nih.gov/nuccore/166895601<br>
 new: https://www.ncbi.nlm.nih.gov/nuccore/AP009381.1
