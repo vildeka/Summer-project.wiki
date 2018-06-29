@@ -11,7 +11,7 @@ atha_rna.fa:21 (rRNA)<br>
 
 ## Cycas taitungensis 
 (modell? i alla fall snyggt mt-genom) <br>
-Have 41 protein coding, 3 rRNA and 21(27) tRNA genes.  
+Have 41 protein coding, 3 rRNA and 27 tRNA genes.  
 
 Annotation of Protein-Coding, rRNA, and tRNA Genes
 
@@ -23,7 +23,7 @@ Chaw S-M, Chun-Chieh Shih A. Wang D. Wu Y-W Liu S-M Chou T-Y. 2008. The mitochon
 
 
 ## Gingko biloba
-Have 41 protein coding, 3 rRNA and 27 (23) tRNA genes
+Have 41 protein coding, 3 rRNA and 23 tRNA genes
 
 Genome assembly by (Wenhu et al. 2016): <br>
 The Cycas and Ginkgo mitogenomes are relatively small, have low substitution rates, and possess numerous genes, introns, and edit sites; we infer that these properties were present in the ancestral seed plant. By contrast, the Welwitschia mitogenome has an expanded size coupled with accelerated substitution rates and extensive loss of these functional features. The Picea genome has expanded further, to more than 4 Mb. With regard to structural evolution, the Cycas and Ginkgo mitogenomes share a remarkable amount of intergenic DNA, which may be related to the limited recombinational activity detected at repeats in Ginkgo. Conversely, the Welwitschia mitogenome shares almost no intergenic DNA with any other seed plant. By conducting the first measurements of rates of DNA turnover in seed plant mitogenomes, we discovered that turnover rates vary by orders of magnitude among species.
