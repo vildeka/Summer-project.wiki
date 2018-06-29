@@ -30,7 +30,24 @@ The Cycas and Ginkgo mitogenomes are relatively small, have low substitution rat
 
 ![alt txt](https://oup.silverchair-cdn.com/oup/backfile/Content_public/Journal/mbe/33/6/10.1093_molbev_msw024/1/m_msw024f1p.jpeg?Expires=2147483647&Signature=l4qGtAyIBoDzbg9-1DG9CHWbeYkGQoXr9G0dH~IeVAA8AXZ97OcRvik0x5s1bq7V9bn9ljHZVp2XLGZuyZxnO~m9fKUYz~lPJaeKvhlk6c3GrdUDzGhWTQ1pDnNp3Nm8V5BywrW~Hf57XQDButwpAI2WH5bu~r0KLmARdI-1ydoo8L5y8i2h1irtc5KtAraYVqQ2YiWoKdHAZw6RHURHUJtjQSgWhDd4fTOQNNx70B~5XeMaETRaX6zYmxshWGvNSEq1qHr2fNVWZBMyvXJwxj2MwdWg4cC6WfdZt28WDncwNlwmBcEyR6sx4TbG6tC8UySJu3dZ5POghSQPSrlSYA__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA)
 
+```
+Table 1.
+General Features of Gymnosperm Mitogenomes.
+ 	               Cycas 	        Ginkgo 	        Welwitschia
+Accession 	       AP009381 	KM672373 	KT313400 
+Size (bp) 	        414,903 	346,544 	978,846 
+GC% 	                46.9 	        50.4 	        53.0 
+Genes 	                71 	        67 	        40 
+  tRNAs 	        27 	        23 	        8 
+  rRNAs 	        3 	        3 	        3 
+  Protein coding 	41 	        41 	        29 
+Introns 	        26 	        25 	        10 
+Predicted edit sites 	1,214 	        1,306 	        226
+```
+
 Wenhu Guo, Felix Grewe, Weishu Fan, Gregory J. Young, Volker Knoop, Jeffrey D. Palmer, Jeffrey P. Mower; Ginkgo and Welwitschia Mitogenomes Reveal Extreme Contrasts in Gymnosperm Mitochondrial Evolution, Molecular Biology and Evolution, Volume 33, Issue 6, 1 June 2016, Pages 1448–1460, Available form don: https://doi.org/10.1093/molbev/msw024
+
+we decided to not include the rpl10 gene as it only partial.<br>
 
 ## Welwitschia mirabilis
 Have 29 protein coding, 3 rRNA and 8 tRNA genes
@@ -40,5 +57,4 @@ Genome assembly by (Wenhu et al. 2016): <br>
 <img src="https://github.com/vildeka/Summer-project/blob/master/species.png?raw=true" />
 
 This tree is based on the chloroplast genomes.
-
 
