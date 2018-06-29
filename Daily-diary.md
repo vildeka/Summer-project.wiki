@@ -214,6 +214,12 @@ ctai_prots.fa:39
 ctai_rna.fa:26
 ```
 This shows that the files for the Ginkgo is missing one protein coding gene and Cycas is missing two protein coding genes and one tRNA gene. This is in addition to the lack of rRNA genes for all of the model organisms.
+Cycas missing: nad2, nad5
+Ginkgo missing: 
+
+it turned out that Lars had been using an older genome from 2008 for Cycas. I found the two missing genes in a article form from 2016. 
+Old: https://www.ncbi.nlm.nih.gov/nuccore/166895601
+new: https://www.ncbi.nlm.nih.gov/nuccore/AP009381.1
 ```
 Table 1.
 General Features of Gymnosperm Mitogenomes.
