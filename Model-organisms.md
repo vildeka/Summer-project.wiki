@@ -13,6 +13,8 @@ atha_rna.fa:21 (rRNA)<br>
 (modell? i alla fall snyggt mt-genom) <br>
 Have 41 protein coding, 3 rRNA and 27 tRNA genes.  
 
+In the supplementary table S1 of (Wenhu et al. 2016) they say they have annotated a new tRNA; trnP-AGG. however it is not to be found on the NCBI page. Therefore I choose not to include it. 
+
 Annotation of Protein-Coding, rRNA, and tRNA Genes
 
 Genome assembly by (Chaw et al. 2008): <br>
@@ -57,4 +59,3 @@ Genome assembly by (Wenhu et al. 2016): <br>
 <img src="https://github.com/vildeka/Summer-project/blob/master/species.png?raw=true" />
 
 This tree is based on the chloroplast genomes.
-
