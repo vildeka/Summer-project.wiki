@@ -299,3 +299,5 @@ Leu<-><->Lys
 IleLeuAspLys
 ATTCTGGACAAAG
 ``
+
+there are 56 genes total between the four model organisms. 
