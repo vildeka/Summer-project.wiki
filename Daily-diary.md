@@ -282,8 +282,7 @@ command:<br>
 4. After waisting one and a half day on this, I asked stack overflow and got a code to sort the file by gene names:<br>
    command: 
    ```
-   awk 'BEGIN{RS="";FS="\n";OFS="|"}{gsub(FS,OFS)}1' all_species_by_models_prots | sort \
-      | awk 'BEGIN{ORS="\n\n";OFS="\n";FS="\\|"}{gsub(FS,OFS)}1' > sorted_all_species_by_models_prots
+   awk -v RS= '{gsub(/\n/,"#")} 1' all_species_by_models_prots | sort | awk '{gsub(/#/,"\n")} 1' > sorted_all_species_by_models_prots
    ```
 5. Then I transferred the file into excel for better visualisation.<br>
 path: `/Users/vilde/Documents/run_exonerate -e.xlsx` 
