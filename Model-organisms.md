@@ -39,4 +39,6 @@ Genome assembly by (Wenhu et al. 2016): <br>
 
 <img src="https://github.com/vildeka/Summer-project/blob/master/species.png?raw=true" />
 
+This tree is based on the chloroplast genomes.
+
 
