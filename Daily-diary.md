@@ -321,6 +321,28 @@ Leu<-><->Lys
 :!!      |||
 IleLeuAspLys
 ATTCTGGACAAAG
-``
+```
 # Friday 29.06.2018
 there are 56 genes total between the four model organisms. 
+
+# Monday 2.07.2018
+- I annotated the three first genes, ND2, ND5 and atp1
+- I started to create a script called `create_gene_sets.py` more or less equivalent to the script Lars started to make called `make_gene_sets.py`. I wanted to create my own script that I could better understand and more easily work with. 
+
+#Thuseday 3.07.2018
+- I continued to work on the `make_gene_sets.py`. so fare I have managed to create a dictionary 
+```
+{'ND2_abie': ['9618 11661', '5874 2217', '770 959'], 'ND2_gnet': ['2303 3878', '1585 1420', '2094 1497', '1085 1274'], 'ND2_juni': ['322 868', '3593 1095', '23950 23770'], 'ND2_pgla': ['142204 144201', '1199782 1199038', '529324 529134'], 'ND2_pice': ['xxx', '28729 28828', 'xxx', '10700 10511'], 'ND2_pine': ['26 182', '6 396', '231 0', '991 571', '664 523', '751 940'], 'ND2_ptae': ['76799 24964', '55221 55410'], 'ND2': ['848 1154', '466 3565', '12605 12794'], 'ND5_abie': ['18661 21086', '15704 17155'], 'ND5_gnet': ['1540 4599', '3970 2705'], 'ND5_juni': ['231 0', '1569 2793', '10749 11145', '28406 28283'], 'ND5_pgla': ['58760 148840', '61471 61867', '31023 29701'], 'ND5_pice': ['52857 55289', '8477 7107'], 'ND5_pine': ['xxx', '2623 1254'], 'ND5_ptae': ['52416 55049', '79756 202596'], 'ND5_taxu': ['5148 7901', '473 1796']}
+```
+- I made a small adjustment to `parse_exo.py` -e flag. The only difference is that now the gene name also contains the species name. The output looks like this:
+```
+ND2_abie
+   abie_by_ctai_prots   contig_1280                        9618, 11661     0,182   abie_by_ctai_prots_0_182
+   abie_by_ctai_prots   contig_6628                        5874,  2217   182,429   abie_by_ctai_prots_182_429
+   abie_by_ctai_prots   contig_9528                         770,   959   427,490   abie_by_ctai_prots_427_490
+ND2_gnet
+   gnet_by_ctai_prots   contig_24062                       2303,  3878     0,182   gnet_by_ctai_prots_0_182
+   gnet_by_ctai_prots   contig_132192                      1585,  1420   182,237   gnet_by_ctai_prots_182_237
+   gnet_by_ctai_prots   contig_25594                       2094,  1497   229,429   gnet_by_ctai_prots_229_429
+   gnet_by_ctai_prots   contig_3862                        1085,  1274   427,490   gnet_by_ctai_prots_427_490
+```
