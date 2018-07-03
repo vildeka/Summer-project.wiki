@@ -346,3 +346,8 @@ ND2_gnet
    gnet_by_ctai_prots   contig_25594                       2094,  1497   229,429   gnet_by_ctai_prots_229_429
    gnet_by_ctai_prots   contig_3862                        1085,  1274   427,490   gnet_by_ctai_prots_427_490
 ```
+- I think I need to create a nested dictionary on the form of: 
+```
+{ND2_abie: {abie_by_ctai_prots_0_182: ['9618 11661'], abie_by_ctai_prots_182_429: ['5874 2217'], abie_by_ctai_prots_427_490: ['770 959']}, ND2_gnet: {gnet_by_ctai_prots_0_182: ['2303 3878'], gnet_by_ctai_prots_182_237: ['1585 1420'], gnet_by_ctai_prots_229_429: ['2094 1497'], gnet_by_ctai_prots_427_490: ['1085 1274']}}
+```
+not 100% sure this is the best solution or a solution at all. Or how to get there. 
