@@ -351,3 +351,6 @@ ND2_gnet
 {ND2_abie: {abie_by_ctai_prots_0_182: ['9618 11661'], abie_by_ctai_prots_182_429: ['5874 2217'], abie_by_ctai_prots_427_490: ['770 959']}, ND2_gnet: {gnet_by_ctai_prots_0_182: ['2303 3878'], gnet_by_ctai_prots_182_237: ['1585 1420'], gnet_by_ctai_prots_229_429: ['2094 1497'], gnet_by_ctai_prots_427_490: ['1085 1274']}}
 ```
 not 100% sure this is the best solution or a solution at all. Or how to get there. 
+
+#Friday 6.07.2018
+- Im almost finished with the script `create_gene_sets.py`. It only lacks the ability to write out the resulting fastas into separate files per gene. 
