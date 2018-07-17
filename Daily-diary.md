@@ -354,3 +354,16 @@ not 100% sure this is the best solution or a solution at all. Or how to get ther
 
 #Friday 6.07.2018
 - Im almost finished with the script `create_gene_sets.py`. It only lacks the ability to write out the resulting fastas into separate files per gene. 
+
+#Monday 9.07.2018
+- I decided to not use any more time on the script. in stead of solving the problem of the script creating separate output files for each gene. I only run it for one gene at a time. 
+
+#Tuesday 17.07.2018
+the previous days I have just been doing the work flow described below. 
+- I found a problem with the genes ccmFc and ccmFn, in gbil, c and n is in small letters while ctai and wmir have the name with capital letter. this has created a problem with the gene sets. The gbil file has overwritten the file with the sequences from ctai and wmir. I have to change the name to be consistent, and then run the script run_exo.py again.
+
+**work flow annotation**
+1. I open a new atom window for each of the 8 species we are looking at. in each window I open the exonerate results for this species e.g `abie_by_gbil_prots`. One tab for each of the 4 model organisms used.
+2. I go into the excel work sheet called `gene_len.xlsx`you can find it in path: /Users/vilde/Documents. For the current gene I am looking at, I fill in the length of the gene in each model organism in this worksheet. I find the gene length by looking at the exonerate results open in the atom window. 
+3. I go into the excel work sheet called `run_exonerate -e.xlsx`. Here I calculate the length of the hits for both query (aa) and match (nucleotides). They are in the free columns. 
+4. I 
