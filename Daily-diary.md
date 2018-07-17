@@ -16,7 +16,7 @@ cmd + shift + 7 comments out full blocks of code<br>
 # Thursday 14.06.2018
 - getting familiar with the directory and the files
 - reading the article of William Stafford Noble on organisation (https://doi.org/10.1371/journal.pcbi.1000424)
-- creating wiki pages on GitHub
+- creating wiki pages on GitHub 
 
 future tasks:
 - runn all the exonerate alignments anew with Arabidopsis
@@ -371,3 +371,5 @@ the previous days I have just been doing the work flow described below.
 6. I copy the all the part involving the one gene I'm annotating and paste it into the file called `gene_in.txt`, replacing the gene already there. 
 7. I run the script `create_gene_sets.py`, and write the result to a file named by the gene <br> Command: python3 create_gene_sets.py gene_in.txt > ccmFc.fa
 8. I open the created file and copy the content into Jalview. I do a Clustal MSA with default settings. I look at the starting position if it starts with ATG and if they are of approximately same length. 
+
+<img src="https://github.com/vildeka/Summer-project/blob/master/work_flow.png?raw=true" />
