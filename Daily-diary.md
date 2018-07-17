@@ -329,7 +329,7 @@ there are 56 genes total between the four model organisms.
 - I annotated the three first genes, ND2, ND5 and atp1
 - I started to create a script called `create_gene_sets.py` more or less equivalent to the script Lars started to make called `make_gene_sets.py`. I wanted to create my own script that I could better understand and more easily work with. 
 
-#Thuseday 3.07.2018
+# Thuseday 3.07.2018
 - I continued to work on the `make_gene_sets.py`. so fare I have managed to create a dictionary 
 ```
 {'ND2_abie': ['9618 11661', '5874 2217', '770 959'], 'ND2_gnet': ['2303 3878', '1585 1420', '2094 1497', '1085 1274'], 'ND2_juni': ['322 868', '3593 1095', '23950 23770'], 'ND2_pgla': ['142204 144201', '1199782 1199038', '529324 529134'], 'ND2_pice': ['xxx', '28729 28828', 'xxx', '10700 10511'], 'ND2_pine': ['26 182', '6 396', '231 0', '991 571', '664 523', '751 940'], 'ND2_ptae': ['76799 24964', '55221 55410'], 'ND2': ['848 1154', '466 3565', '12605 12794'], 'ND5_abie': ['18661 21086', '15704 17155'], 'ND5_gnet': ['1540 4599', '3970 2705'], 'ND5_juni': ['231 0', '1569 2793', '10749 11145', '28406 28283'], 'ND5_pgla': ['58760 148840', '61471 61867', '31023 29701'], 'ND5_pice': ['52857 55289', '8477 7107'], 'ND5_pine': ['xxx', '2623 1254'], 'ND5_ptae': ['52416 55049', '79756 202596'], 'ND5_taxu': ['5148 7901', '473 1796']}
@@ -352,13 +352,13 @@ ND2_gnet
 ```
 not 100% sure this is the best solution or a solution at all. Or how to get there. 
 
-#Friday 6.07.2018
+# Friday 6.07.2018
 - Im almost finished with the script `create_gene_sets.py`. It only lacks the ability to write out the resulting fastas into separate files per gene. 
 
 #Monday 9.07.2018
 - I decided to not use any more time on the script. in stead of solving the problem of the script creating separate output files for each gene. I only run it for one gene at a time. 
 
-#Tuesday 17.07.2018
+# Tuesday 17.07.2018
 the previous days I have just been doing the work flow described below. 
 - I found a problem with the genes ccmFc and ccmFn, in gbil, c and n is in small letters while ctai and wmir have the name with capital letter. this has created a problem with the gene sets. The gbil file has overwritten the file with the sequences from ctai and wmir. I have to change the name to be consistent, and then run the script run_exo.py again.
 
