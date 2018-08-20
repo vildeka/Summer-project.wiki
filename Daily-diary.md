@@ -379,19 +379,19 @@ the previous days I have just been doing the work flow described below.
 - implementing the use of MACSE alignment program</br>
 - implementing Lars's program alv to display MSA </br>
 
-The arv program can be found her:</br>
+The alv program can be found her:</br>
 https://github.com/arvestad/alv</br>
 
-The bash script make_alignments.sh was provided by Lars. It creates MSA files of all the files in the folder results_annotated_genes.</br> It creates two files for each gene ´*fa.pep.aln´ and ´*fa.nt.aln´. One with translated peptides and one with the nucleotides.</br>
+The bash script make_alignments.sh was provided by Lars. It creates MSA files of all the files in the folder results_annotated_genes.</br> It creates two files for each gene `*fa.pep.aln` and `*fa.nt.aln`. One with translated peptides and one with the nucleotides.</br>
 path: /Users/vilde/Downloads/results_annotated_genes/make_alignments.sh
 command: 
 ```
-sh make_alignments.sh
+$ sh make_alignments.sh
 ```
 I modified it so that I could also run it on single gene files at a time.</br>
 
 The alignments files can be visualised in the terminal with the alv program. </br>
 command: 
 ```
-alv rps19.fa.nt.aln
+$ alv rps19.fa.nt.aln
 ```
