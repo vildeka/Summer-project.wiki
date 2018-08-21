@@ -380,14 +380,16 @@ the previous days I have just been doing the work flow described below.
 - implementing Lars's program alv to display MSA </br>
 
 The MACSE is used because it is accounting for frameshifts and stop codons without disrupting the underlying codon structure.<br>
-Stop codons are marked with (*) stars in amino acid sequences. Frameshifts inferred by MACSE are marked with (!) exclamation marks.
+**Stop codons** are marked with (*) stars in amino acid sequences.<br>
+**Frameshifts** inferred by MACSE are marked with (!) exclamation marks.<br>
+source: <br>
 http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0022594
 https://bioweb.supagro.inra.fr/macse/index.php?menu=releases </p>
 
 The alv program can be found her:<br>
 https://github.com/arvestad/alv</p>
 
-The bash script make_alignments.sh was provided by Lars. It creates MSA files of all the files in the folder results_annotated_genes.<br> It creates two files for each gene `*fa.pep.aln` and `*fa.nt.aln`. One with translated peptides and one with the nucleotides. </p>
+The bash script `make_alignments.sh` was provided by Lars. It creates MSA files of all the files in the folder results_annotated_genes.<br> It creates two files for each gene `*fa.pep.aln` and `*fa.nt.aln`. One with translated peptides and one with the nucleotides. </p>
 path: /Users/vilde/Downloads/results_annotated_genes/make_alignments.sh<br>
 command: 
 ```
